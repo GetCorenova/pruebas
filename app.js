@@ -12,7 +12,7 @@
   const SUBIDA = 'https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name,createdTime';
   // ID de cliente del proyecto de prueba en modo Personal. No es secreto.
   // El cliente 2 es opcional: sirve para saber si appDataFolder depende del cliente o del proyecto (01 §9).
-  const CLIENTES = { 1: 'PENDIENTE', 2: '' };
+  const CLIENTES = { 1: '457764868653-ukg1b8uvh16reiqj069u6dplo0od8aco.apps.googleusercontent.com', 2: '' };
   const VARIANTE = document.querySelector('meta[name="variante"]')?.content ?? '?';
   const PREFIJO = 'prueba-';
 
