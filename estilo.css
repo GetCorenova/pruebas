@@ -1,0 +1,79 @@
+html { visibility: hidden; }
+html.visible { visibility: visible; }
+
+:root {
+  --fondo: #f6f4ee;
+  --texto: #1c1f1d;
+  --suave: #5a615c;
+  --borde: #c9c4b6;
+  --marca: #1f3a34;
+  --bien: #1d6b3a;
+  --mal: #a3261b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main { max-width: 44rem; margin: 0 auto; padding: 1rem; }
+
+h1 { font-size: 1.4rem; margin: 0 0 .25rem; color: var(--marca); }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 .5rem; color: var(--marca); border-bottom: 1px solid var(--borde); padding-bottom: .25rem; }
+p { margin: .25rem 0 .75rem; }
+a { color: var(--marca); }
+
+.nota { color: var(--suave); font-size: .9rem; }
+.alerta { color: var(--mal); font-weight: 600; }
+
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .75rem; margin: 0 0 .75rem; }
+dt { color: var(--suave); }
+dd { margin: 0; overflow-wrap: anywhere; }
+
+label { display: block; margin: .5rem 0 .25rem; }
+label.casilla { display: flex; gap: .5rem; align-items: center; }
+input[type="email"], select, textarea {
+  width: 100%;
+  font: inherit;
+  padding: .5rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--texto);
+}
+textarea { font-family: ui-monospace, Consolas, monospace; font-size: .8rem; }
+
+.botones { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0; }
+button {
+  min-height: 44px;
+  padding: .5rem .9rem;
+  font: inherit;
+  color: #fff;
+  background: var(--marca);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button.secundario { color: var(--marca); background: transparent; border: 1px solid var(--marca); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #c58b00;
+  outline-offset: 2px;
+}
+
+ol.registro {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: .8rem;
+  padding-left: 1.5rem;
+  max-height: 20rem;
+  overflow: auto;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+}
+ol.registro li { overflow-wrap: anywhere; }
+ol.registro li.ok { color: var(--bien); }
+ol.registro li.error { color: var(--mal); }
